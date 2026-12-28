@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8fb">
+  <meta name="description" content="Portofolio ilustrasi anime — kumpulan karya, eksplorasi karakter, dan dunia visual dari Pixiv.">
+  <title>Atelier — Anime Illustration Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#fff8fb;--paper:#fffdfd;--ink:#342b39;--muted:#8e8290;--pink:#f4c8d9;--pink2:#fae5ed;--lav:#e9e1f8;--peach:#f8e2d5;--line:#f0e5eb;--accent:#bd7898;--shadow:0 18px 50px rgba(95,62,83,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}
+    .shell{width:min(1180px,calc(100% - 48px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:.04em}.brand-mark{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,#f5c6d8,#d9c9f1);display:grid;place-items:center;color:#fff;font-family:Georgia;font-size:20px}
+    .navlinks{display:flex;gap:30px;font-size:13px;color:#786c7b}.navlinks a:hover{color:var(--accent)}.nav-cta{padding:11px 17px;border:1px solid #e8cbd8;border-radius:99px;color:#9e6683;font-size:12px;font-weight:700}
+    .hero{display:grid;grid-template-columns:1.04fr .96fr;gap:55px;align-items:center;padding:75px 0 82px}
+    .eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.2em;font-size:10px;font-weight:700;color:var(--accent)}.eyebrow:before{content:"";width:28px;height:1px;background:#d79bb7}
+    h1{font:500 clamp(46px,6vw,76px)/1.04 "Playfair Display",serif;letter-spacing:-.045em;margin:22px 0 20px}h1 em{color:#c887a6;font-weight:500}
+    .hero-copy{max-width:490px;color:#827583;font-size:14px;line-height:1.9}.hero-actions{display:flex;align-items:center;gap:14px;margin-top:30px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:99px;padding:14px 21px;background:#d99db8;color:white;font-size:12px;font-weight:700;box-shadow:0 8px 20px #eacbd9;transition:.2s}.btn:hover{transform:translateY(-2px);background:#c987a6}.text-link{font-size:12px;font-weight:700;color:#8e7187}
+    .hero-art{height:440px;position:relative;display:grid;place-items:center}.art-backdrop{position:absolute;width:78%;height:88%;border-radius:48% 48% 35% 35%;background:linear-gradient(145deg,#f7dce7,#e8e0f6 58%,#f9e8de);transform:rotate(5deg)}
+    .art-frame{position:relative;width:67%;height:84%;border:9px solid rgba(255,255,255,.75);border-radius:48% 48% 12px 12px;overflow:hidden;box-shadow:var(--shadow);background:linear-gradient(155deg,#f3cbdc,#d8c9ed 55%,#f8e4d9)}
+    .art-frame img{width:100%;height:100%;object-fit:cover;display:block}.work.no-img img{display:none}.work.no-img:before{content:"✿";display:grid;place-items:center;aspect-ratio:1;font-size:42px;color:#fff;background:linear-gradient(135deg,#e7b4cb,#c5b5e4)}.art-placeholder{height:100%;display:grid;place-items:center;text-align:center;padding:25px;color:#fff;font:italic 25px "Playfair Display",serif;background:radial-gradient(circle at 55% 28%,#fff8 0 7%,transparent 8%),linear-gradient(145deg,#d99db8,#b6a5d8 60%,#e9bda9)}
+    .float-note{position:absolute;right:0;bottom:43px;background:#fffdfd;padding:15px 18px;border-radius:14px;box-shadow:var(--shadow);font-size:11px;color:#8a7a8a;transform:rotate(-4deg)}.float-note strong{display:block;color:#57495a;font:italic 17px "Playfair Display"}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}.section-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}.section-head h2{font:500 38px "Playfair Display";margin:8px 0 0;letter-spacing:-.03em}.section-desc{font-size:12px;color:var(--muted);max-width:290px;line-height:1.7}
+    .gallery-section{padding:55px 0 92px;border-top:1px solid var(--line)}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:27px}.filter{border:1px solid var(--line);background:#fffdfd;color:#897b89;border-radius:99px;padding:9px 15px;font-size:11px;cursor:pointer}.filter.active,.filter:hover{background:#f4dce7;border-color:#f4dce7;color:#85556f}
+    .gallery{columns:4 220px;column-gap:17px}.work{break-inside:avoid;margin:0 0 17px;border-radius:15px;overflow:hidden;background:white;box-shadow:0 5px 22px rgba(95,62,83,.045);cursor:pointer;transition:transform .25s,box-shadow .25s}.work:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.work img{display:block;width:100%;height:auto;min-height:180px;object-fit:cover;background:linear-gradient(135deg,#f3d9e5,#e5def2)}.work-info{padding:13px 14px 15px}.work-title{font:500 16px "Playfair Display";margin:0 0 6px}.work-meta{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:#a193a1}.tag{color:#bd7898}
+    .empty{display:none;padding:38px 25px;text-align:center;border:1px dashed #e7d4df;border-radius:18px;color:#8d7d8e;font-size:13px;line-height:1.8;background:#fffafc}.empty strong{display:block;color:#5d4c5d;margin-bottom:5px}
+    .about{padding:75px 0;background:#f8edf3}.about-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}.about-card{min-height:270px;border-radius:22px;background:linear-gradient(145deg,#f2cadb,#e5def4 65%,#f8e5dc);display:grid;place-items:center;text-align:center;padding:30px;color:#fff}.about-card .monogram{font:italic 82px "Playfair Display";line-height:1}.about-card span{font-size:10px;letter-spacing:.22em;text-transform:uppercase;margin-top:10px}.about h2{font:500 40px "Playfair Display";margin:10px 0 17px}.about p{font-size:13px;color:#847685;line-height:1.95;max-width:600px}.about-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.pill-link{font-size:11px;padding:11px 15px;border:1px solid #e5cbd8;border-radius:99px;color:#95657e}
+    footer{padding:28px 0;color:#a193a1;font-size:10px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .modal{position:fixed;inset:0;background:rgba(43,32,45,.82);display:none;align-items:center;justify-content:center;padding:25px;z-index:10;backdrop-filter:blur(8px)}.modal.open{display:flex}.modal-box{max-width:min(920px,95vw);max-height:92vh;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(220px,.7fr);background:#fffafc;border-radius:18px;overflow:hidden;position:relative}.modal-image{background:#eee1eb;display:grid;place-items:center;min-height:300px}.modal-image img{max-width:100%;max-height:88vh;object-fit:contain;display:block}.modal-info{padding:35px 28px;align-self:center}.modal-info h3{font:500 26px "Playfair Display";margin:0 0 12px}.modal-info p{font-size:12px;color:#8e8290;line-height:1.8}.modal-close{position:absolute;right:12px;top:12px;border:0;background:#fff;border-radius:50%;width:36px;height:36px;font-size:20px;cursor:pointer;z-index:2;color:#655565}
+    .status{font-size:11px;color:#a08e9e;margin-top:16px;line-height:1.7}.status a{text-decoration:underline;color:#a96f8d}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:15px;padding:55px 0 60px}.hero-art{height:350px;grid-row:1}.hero-copy{max-width:600px}.about-inner{grid-template-columns:1fr;gap:28px}.about-card{min-height:210px}.gallery{columns:3 180px}}
+    @media(max-width:560px){.shell{width:min(100% - 32px,1180px)}.nav{height:68px}.navlinks{display:none}.hero{padding-top:35px}.hero-art{height:300px}.art-frame{width:65%;height:82%}.section-head{display:block}.section-desc{margin-top:12px}.section-head h2{font-size:33px}.gallery{columns:2 135px;column-gap:10px}.work{margin-bottom:10px;border-radius:11px}.work-info{padding:10px}.work-title{font-size:14px}.about{padding:55px 0}.about h2{font-size:34px}.modal-box{display:block;overflow:auto}.modal-image img{max-height:58vh}.modal-info{padding:22px}.modal-info h3{font-size:22px}}
+    /* ===== Animasi ===== */
+    @keyframes rise{from{opacity:0;translate:0 26px}}
+    @keyframes float{50%{translate:0 -10px}}
+    @keyframes sway{50%{rotate:-4deg}}
+    @keyframes pop{from{opacity:0;scale:.92}}
+    @keyframes fade{from{opacity:0}}
+    @keyframes fall{to{transform:translate(var(--drift),110vh) rotate(540deg)}}
+    @media(prefers-reduced-motion:no-preference){
+      .hero>div:first-child>*{animation:rise .8s ease backwards}
+      .hero>div:first-child>:nth-child(2){animation-delay:.12s}
+      .hero>div:first-child>:nth-child(3){animation-delay:.24s}
+      .hero>div:first-child>:nth-child(4){animation-delay:.36s}
+      .art-frame{animation:pop 1s ease backwards,float 6s ease-in-out 1s infinite}
+      .art-backdrop{animation:sway 9s ease-in-out infinite}
+      .float-note{animation:float 4.5s ease-in-out infinite}
+      .art-frame img{animation:fade 1s ease}
+      .brand-mark{transition:rotate .6s}.brand:hover .brand-mark{rotate:180deg}
+      .work{animation:rise .6s ease backwards}
+      .work img{transition:scale .5s}.work:hover img{scale:1.06}.work{isolation:isolate}
+      .filter{transition:background .25s,color .25s,translate .25s}.filter:hover{translate:0 -2px}
+      .modal.open{animation:fade .25s ease}
+      .modal.open .modal-box{animation:pop .35s ease}
+      .reveal{opacity:0;translate:0 30px;transition:opacity .8s,translate .8s}
+      .reveal.visible{opacity:1;translate:none}
+      .petal{position:fixed;top:-20px;width:12px;height:9px;border-radius:80% 0;background:#f1b9d0;opacity:.6;pointer-events:none;z-index:5;animation:fall linear infinite}
+    }
+  </style>
+</head>
+<body>
+  <header class="shell nav">
+    <a class="brand" href="#top" aria-label="Kembali ke atas"><span class="brand-mark">✿</span><span>ATELIER <span style="font-weight:400;color:#b58ba1">/ ILLUSTRATION</span></span></a>
+    <nav class="navlinks" aria-label="Navigasi"><a href="#works">Gallery</a><a href="#about">About</a></nav>
+    <a class="nav-cta" href="https://www.pixiv.net/en/users/9971871" target="_blank" rel="noopener">VISIT PIXIV ↗</a>
+  </header>
+
+  <main id="top">
+    <section class="shell hero">
+      <div>
+        <div class="eyebrow">A little world of imagination</div>
+        <h1>Drawn from<br><em>daydreams.</em></h1>
+        <p class="hero-copy">A collection of illustrations, characters, and little stories told through colors. Welcome to my visual playground.</p>
+        <div class="hero-actions"><a class="btn" href="#works">Explore artworks <span>↗</span></a><a class="text-link" href="https://www.pixiv.net/en/users/9971871" target="_blank" rel="noopener">More on Pixiv ↗</a></div>
+      </div>
+      <div class="hero-art" aria-label="Featured illustration">
+        <div class="art-backdrop"></div>
+        <div class="art-frame"><div class="art-placeholder">a canvas<br>of daydreams ✿</div></div>
+        <div class="float-note"><strong>soft colors,</strong> endless stories.</div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="works">
+      <div class="shell">
+        <div class="section-head"><div><div class="section-kicker">Selected works</div><h2>Illustration gallery</h2></div><p class="section-desc">A small collection of visual moments. Select an artwork to see a larger preview.</p></div>
+        <div class="filters" id="filters" aria-label="Filter kategori"><button class="filter active" data-filter="all">All works</button><!-- <button class="filter" data-filter="illustration">Illustration</button><button class="filter" data-filter="character">Character</button> --><button class="filter" data-filter="fanart">Fanart</button><button class="filter" data-filter="original">Original</button></div>
+        <div class="gallery" id="gallery" aria-live="polite"></div>
+        <div class="empty" id="empty"><strong>Belum ada karya yang bisa ditampilkan</strong>Pastikan <code>artworks.js</code> satu folder dengan halaman ini.</div>
+        <p class="status" id="status">Memuat karya…</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="shell about-inner">
+        <div class="about-card"><div><div class="monogram">✿</div><span>Artist portfolio</span></div></div>
+        <div><div class="section-kicker">A little about me</div><h2>Creating worlds,<br><em style="color:#c887a6">one sketch at a time.</em></h2>
+          <p>This space is a curated home for my anime-inspired illustrations and creative experiments. Every piece is a small exploration of character, mood, color, and imagination. For the newest uploads and complete artwork details, visit my Pixiv profile.</p>
+          <div class="about-links"><a class="btn" href="https://www.pixiv.net/en/users/9971871" target="_blank" rel="noopener">Follow on Pixiv ↗</a><a class="pill-link" href="#works">Back to gallery ↑</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="shell footer-inner"><span>© <span id="year"></span> ATELIER — Personal illustration portfolio</span><span>Artwork belongs to its respective creator · <a href="https://www.pixiv.net/en/users/9971871" target="_blank" rel="noopener">Pixiv profile ↗</a></span></div></footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Artwork preview">
+    <div class="modal-box"><button class="modal-close" id="closeModal" aria-label="Close preview">×</button><div class="modal-image"><img id="modalImg" alt=""></div><div class="modal-info"><div class="section-kicker">Artwork preview</div><h3 id="modalTitle">Artwork</h3><p id="modalMeta">Illustration</p><a class="btn" id="modalLink" href="#" target="_blank" rel="noopener">Open on Pixiv ↗</a></div></div>
+  </div>
+
+  <script src="artworks.js"></script>
+  <script>
+    const PIXIV_USER_ID = "9971871";
+    const PIXIV_PROFILE = `https://www.pixiv.net/en/users/${PIXIV_USER_ID}`;
+
+    // // Opsional: isi array ini jika Pixiv tidak mengizinkan pemuatan otomatis.
+    // // image: URL gambar thumbnail/karya yang dapat diakses publik.
+    // // url: URL halaman karya Pixiv. category: illustration | character | fanart | original.
+    // const MANUAL_ARTWORKS = [
+    // // { id: "ARTWORK_ID", title: "Judul karya", image: "https://...", url: "https://www.pixiv.net/artworks/ARTWORK_ID", category: "illustration" }
+    // ];
+
+
+    const gallery = document.getElementById("gallery");
+    const empty = document.getElementById("empty");
+    const statusEl = document.getElementById("status");
+    let artworks = [];
+    let activeFilter = "all";
+
+    const ORIGINAL_TAGS = ["オリジナルキャラクター", "創作"];
+    // Tag karya ini tidak menunjukkan original/fanart, jadi hanya tampil di "All works".
+    const UNCLASSIFIED_IDS = ["103871782", "105110080"];
+
+    function getCategory(item) {
+      if (item.category === "original" || item.category === "fanart") return item.category;
+      if ((item.tags || []).some(t => ORIGINAL_TAGS.includes(t))) return "original";
+      return UNCLASSIFIED_IDS.includes(String(item.id)) ? "illustration" : "fanart";
+    }
+
+    function normalizeArtwork(item) {
+      const id = String(item.id || "");
+      const remote = item.thumbnail || item.image;
+      if (!id || !remote) return null;
+      return {
+        id,
+        title: item.title || "Untitled artwork",
+        // Salinan lokal dipakai dulu, lalu URL dari JSON sebagai cadangan.
+        local: `images/${id}.jpg`,
+        remote,
+        link: item.url || `https://www.pixiv.net/artworks/${id}`,
+        category: getCategory(item),
+        tags: item.tags || [],
+        date: item.date || "",
+        pages: item.pageCount || 1
+      };
+    }
+
+    function formatDate(value) {
+      const d = new Date(value);
+      return isNaN(d) ? "" : d.toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Tokyo" });
+    }
+
+    function setImage(img, art, onFail) {
+      img.referrerPolicy = "no-referrer";
+      img.onerror = () => {
+        img.onerror = onFail || null;
+        img.src = art.remote;
+      };
+      img.alt = art.title;
+      img.src = art.local;
+    }
+
+    function render() {
+      gallery.innerHTML = "";
+      const visible = artworks.filter(a => activeFilter === "all" || a.category === activeFilter);
+      visible.forEach((art, index) => {
+        const card = document.createElement("article");
+        card.className = "work";
+        card.tabIndex = 0;
+        card.style.animationDelay = `${Math.min(index, 11) * 70}ms`;
+        card.innerHTML = `<img loading="lazy" alt=""><div class="work-info"><h3 class="work-title"></h3><div class="work-meta"><span class="tag"></span><span class="pages"></span></div></div>`;
+        const img = card.querySelector("img");
+        setImage(img, art, () => card.classList.add("no-img"));
+        card.querySelector(".work-title").textContent = art.title;
+        card.querySelector(".tag").textContent = art.category;
+        card.querySelector(".pages").textContent = art.pages > 1 ? `${art.pages} halaman` : "PIXIV ↗";
+        card.addEventListener("click", () => openPreview(art));
+        card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openPreview(art); } });
+        gallery.appendChild(card);
+      });
+      empty.style.display = visible.length ? "none" : "block";
+    }
+
+    function openPreview(art) {
+      setImage(document.getElementById("modalImg"), art);
+      document.getElementById("modalTitle").textContent = art.title;
+      document.getElementById("modalMeta").textContent = [formatDate(art.date), `${art.pages} halaman`, art.tags.join(", ")].filter(Boolean).join(" · ");
+      document.getElementById("modalLink").href = art.link;
+      document.getElementById("modal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+    function closePreview() {
+      document.getElementById("modal").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+    document.getElementById("closeModal").addEventListener("click", closePreview);
+    document.getElementById("modal").addEventListener("click", e => { if (e.target.id === "modal") closePreview(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closePreview(); });
+    document.getElementById("filters").addEventListener("click", e => {
+      const button = e.target.closest("[data-filter]");
+      if (!button) return;
+      activeFilter = button.dataset.filter;
+      document.querySelectorAll(".filter").forEach(b => b.classList.toggle("active", b === button));
+      render();
+    });
+
+    function loadArtworks() {
+      try {
+        // const response = await fetch("artworks.json", { cache: "no-cache" });
+        // if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        // const data = await response.json();
+        const data = window.ARTWORKS;
+        if (!data) throw new Error("artworks.js tidak ditemukan");
+        artworks = data.map(normalizeArtwork).filter(Boolean)
+          .sort((a, b) => new Date(b.date) - new Date(a.date));
+        statusEl.textContent = `${artworks.length} karya dimuat.`;
+        render();
+        showFeatured(artworks[0]);
+      } catch (error) {
+        console.error(error);
+        render();
+        statusEl.textContent = "Gagal memuat artworks.js.";
+      }
+    }
+
+    // Karya terbaru tampil di bagian hero; placeholder tetap ada jika gambar gagal.
+    function showFeatured(art) {
+      if (!art) return;
+      const img = new Image();
+      img.onload = () => document.querySelector(".art-frame").replaceChildren(img);
+      setImage(img, art);
+    }
+
+    // async function loadPixiv() {
+    // if (MANUAL_ARTWORKS.length) {
+    // artworks = MANUAL_ARTWORKS.map(normalizeArtwork).filter(Boolean);
+    // statusEl.textContent = `${artworks.length} karya dimuat dari data manual.`;
+    // render();
+    // return;
+    // }
+    // try {
+    // // Endpoint AJAX Pixiv bukan API publik resmi; browser atau Pixiv dapat memblokir CORS.
+    // const response = await fetch(`https://www.pixiv.net/ajax/user/${PIXIV_USER_ID}/profile/all`, {
+    // headers: { "Accept": "application/json" }, credentials: "omit"
+    // });
+    // if (!response.ok) throw new Error("Pixiv response unavailable");
+    // const json = await response.json();
+    // const body = json.body || json;
+    // const ids = Object.keys(body.illusts || {}).concat(Object.keys(body.manga || {})).slice(0, 24);
+    // const details = await Promise.all(ids.map(async id => {
+    // try {
+    // const r = await fetch(`https://www.pixiv.net/ajax/illust/${id}`, { headers: { "Accept": "application/json" }, credentials: "omit" });
+    // if (!r.ok) return null;
+    // const d = await r.json();
+    // const item = d.body || d;
+    // return normalizeArtwork({ id, title: item.title, url: item.urls?.regular || item.urls?.small, thumbnail: item.urls?.small });
+    // } catch (_) { return null; }
+    // }));
+    // artworks = details.filter(Boolean);
+    // if (!artworks.length) throw new Error("No public artwork data");
+    // statusEl.textContent = `${artworks.length} karya berhasil dimuat dari profil Pixiv.`;
+    // render();
+    // } catch (error) {
+    // artworks = [];
+    // render();
+    // statusEl.innerHTML = `Pemuatan otomatis tidak tersedia di browser ini. <a href="${PIXIV_PROFILE}" target="_blank" rel="noopener">Lihat semua karya langsung di Pixiv ↗</a>`;
+    // }
+    // }
+
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    // loadPixiv();
+    loadArtworks();
+  </script>
+  <script>
+    // Animasi tambahan, dilewati jika pengguna mengurangi gerakan.
+    if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.15 });
+      document.querySelectorAll(".section-head, .about-card, .about-inner > div:last-child").forEach(el => {
+        el.classList.add("reveal");
+        observer.observe(el);
+      });
+
+      // Kelopak sakura yang berjatuhan.
+      for (let i = 0; i < 14; i++) {
+        const petal = document.createElement("span");
+        petal.className = "petal";
+        petal.setAttribute("aria-hidden", "true");
+        petal.style.left = `${Math.random() * 100}%`;
+        petal.style.animationDuration = `${9 + Math.random() * 9}s`;
+        petal.style.animationDelay = `${-Math.random() * 18}s`;
+        petal.style.setProperty("--drift", `${Math.random() * 160 - 80}px`);
+        document.body.appendChild(petal);
+      }
+    }
+  </script>
+</body>
+</html>
